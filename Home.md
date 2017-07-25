@@ -6,7 +6,7 @@ This is **Derek**
 He has a problem...He wants to find his wife **Lyudmila**  
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Falicia.png?raw=true)
 
-Derek is a master pyromaniac, use his skills to blow up stuff to get to his wife! 
+Derek is a master demolitionist, use his skills to blow up stuff to get to his wife! 
 
 Help Derek by using the WASD or Arrow Keys to move around  
 
