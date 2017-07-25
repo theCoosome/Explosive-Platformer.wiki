@@ -1,10 +1,10 @@
 Welcome to the Explosive-Platformer wiki!
 
 This is **Derek**  
-![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Human.png?raw=true)
+![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Derek.png?raw=true)
 
 He has a problem...He wants to find his wife **Lyudmila**  
-![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Human.png?raw=true)
+![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Falicia.png?raw=true)
 
 Derek is a master pyromaniac, use his skills to blow up stuff to get to his wife! 
 
