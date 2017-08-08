@@ -18,4 +18,4 @@ Each type senses the presence of a block of its color. For instance, an **blue s
 ## The Switch
 The **switch** affects the world in similar ways to the sensor, but instead of checking if it is touching a block, it is triggered by player interaction. Pressing 'E' when near a switch will cause it to be tripped, at which point it will change its light to green. After a short period of time, it will revert to its original red appearance.
 
-![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Switch.png?raw=true)
+![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/switch.png?raw=true)
