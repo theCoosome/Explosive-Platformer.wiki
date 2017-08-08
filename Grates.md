@@ -1,4 +1,4 @@
-**Grates** can be found throughout Derek's world. They are designed to block the passage of three categories of things, and the grate assumes a different appearance when blocking each type. If it blocks more than one type, it combines the appearances. The four general types of grate appearances are:
+**Grates** can be found throughout Derek's world. They are designed to block the passage of three categories of things, and the grate assumes a different appearance when blocking each type. If it blocks more than one type, it combines the appearances. Grates can typically be interacted with, and have their type changes by triggering either a **switch**, or a **sensor**. The four general types of grate appearances are:
 
 ### Empty
 
