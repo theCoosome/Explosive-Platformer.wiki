@@ -22,6 +22,7 @@ Derek has lots of types of bombs at his disposal. See what type you're using by 
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetDefault.png?raw=true)  ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetDestructive.png?raw=true)  ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetJumper.png?raw=true)  ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetMulti.png?raw=true)
 
 **Bricks** fill the world, and usually make up the surfaces Derek can stand on. They look like **this**
+
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Bricks/Brick.png?raw=true)
 
 **Blocks** also take up space in the world, but Derek can interact with them.
