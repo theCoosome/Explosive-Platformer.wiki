@@ -1,15 +1,15 @@
 ## The Sensor
 Several types of **sensors** are littered throughout Derek's world. They come in three flavors:
 
-Blue
+**Blue**
 
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Bricks/SensorMoving.png?raw=true)
 
-Purple
+**Purple**
 
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Bricks/SensorMulti.png?raw=true)
 
-Orange
+**Orange**
 
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Bricks/SensorDest.png?raw=true)
 
