@@ -17,6 +17,11 @@ Help Derek by using the WASD or Arrow Keys to move around
 **LEFT-Click to throw a bomb**  
 **SPACE to detonate the bomb**   
 
+Derek has lots of types of bombs at his disposal. See what type you're using by looking for one of **these** in the upper right
+
+![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetDefault.png?raw=true)  
+![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetDestructive.png?raw=true)  ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetJumper.png?raw=true)  ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetMulti.png?raw=true)
+
 ***
 
 
