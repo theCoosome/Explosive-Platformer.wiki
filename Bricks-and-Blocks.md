@@ -1,5 +1,3 @@
-# Bricks and Blocks
-
 ## Bricks
 
 Bricks fill the world, and usually make up the surfaces Derek can stand on. They look like **this**
