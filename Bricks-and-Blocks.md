@@ -1,10 +1,10 @@
-##Bricks 
+# Bricks 
 
 Bricks fill the world, and usually make up the surfaces Derek can stand on. They look like **this**
 
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Bricks/Brick.png?raw=true)
 
-##**Blocks** also take up space in the world, but Derek can interact with them.
+#**Blocks** also take up space in the world, but Derek can interact with them.
 
 **Orange** blocks are **destructible**, and can be removed from the world with a little firepower.
 
