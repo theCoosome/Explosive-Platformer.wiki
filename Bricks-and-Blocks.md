@@ -18,6 +18,6 @@ Bricks fill the world, and usually make up the surfaces Derek can stand on. They
 
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Bricks/BrickMoving.png?raw=true)
 
-**Purple** blocks combine the traits of the other types of blocks, being both movable and destructible.
+**Purple** blocks **combine** the traits of the other types of blocks, being both movable and destructible.
 
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Bricks/BrickMulti.png?raw=true)
