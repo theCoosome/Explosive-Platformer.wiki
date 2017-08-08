@@ -1,4 +1,3 @@
-## Bomb Types
 Derek has lots of types of bombs at his disposal. See what type you're using by looking for a **detonator** in the upper left!
 
 ### The Normal Bomb
