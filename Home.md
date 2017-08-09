@@ -14,7 +14,7 @@ Help Derek by using the WASD or Arrow Keys to move around
 **DOWN or S is crouch**  
 **RIGHT or D is moving to the right**  
 **LEFT or A is moving to the left**  
-**LEFT-Click to throw a bomb**  
+**LEFT-CLICK to throw a bomb**  
 **SPACE to detonate the bomb**   
 
 ***
