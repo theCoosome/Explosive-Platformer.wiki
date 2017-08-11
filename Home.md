@@ -3,7 +3,7 @@ Welcome to the Explosive-Platformer wiki!
 This is **Derek**  
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Dereks/Derek.png?raw=true)
 
-He has a problem...He wants to find his wife **Falicia**  
+He has a problem...He wants to rescue his wife **Falicia**  
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Falicia/Falicia.png?raw=true)
 
 Derek is a master demolitionist, use his skills to blow up stuff to get to his wife! 
