@@ -8,7 +8,7 @@ Here's its detonator and bomb:
 ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/UI/DetDefault.png?raw=true)   ![](https://github.com/theCoosome/Explosive-Platformer/blob/master/assets/Bombs/Bomb.png?raw=true)
 
 ### The Knockback bomb
-Nobody seems to be able to decide what exactly this bomb is called. It has many nicknames, including the 'Kickback' bomb, the 'Knockback' bomb, the 'Tosser' bomb, the 'Jumper' bomb, and the 'Thrower' bomb. One thing is for sure, though. It throws objects -- as well as people -- quite long distances. In other words, it has very **powerful knockback**. It also does **minimal damage** to destructible blocks. Typically, Derek can have only two of these thrown at once, but on occasion he can throw up to ten.
+Nobody seems to be able to decide what exactly this bomb is called. It has many nicknames, including the 'Kickback' bomb, the 'Knockback' bomb, the 'Tosser' bomb, the 'Jumper' bomb, and the 'Thrower' bomb. One thing is for sure, though. It throws objects -- as well as people -- for quite long distances. In other words, it has very **powerful knockback**. It also does **minimal damage** to destructible blocks. Typically, Derek can have only two of these thrown at once, but can occasionally throw up to ten.
 
 Here's its detonator and bomb:
 
